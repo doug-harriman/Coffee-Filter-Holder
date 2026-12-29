@@ -1,1 +1,12 @@
+# Backup Files
 *.FCBak
+
+# Export formats
+*.step
+*.STEP
+*.stp
+*.stl
+
+# Fabrication Files
+*.nc
+*.gcode
